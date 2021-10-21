@@ -1,1 +1,1 @@
-https://twitter.com/RCVolus
+![https://twitter.com/RCVolus](https://storage.rcv.gg/file/data/6v2wzbnmg2tbylfzhldr/PHID-FILE-7qggygnnovuglg54g22b/RCV_Fist_Colour.png)

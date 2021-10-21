@@ -22,7 +22,7 @@ http://localhost:3003/pages/op-rcv-caster/gfx.html?set=2
 ***
 
 ## RCV-Teams
-Used to set current matchup
+Used to set current matchup and generates overlays
 - Team names and tags
 - Format (bo1/bo3/bo5)
 - Match score
@@ -31,6 +31,13 @@ Winning team is highlighted based on score
 [Anleitung---]
 Unset: remove current game
 Clear Matches: clear history of matches played
+
+### Talk
+Shows team names and tags for caster cams / similar screen
+### Ingame
+Ingame overlay for top scoreboard, scores are only shown when format is not bo1
+### Pause
+History of all saved matchups
 
 ***
 

@@ -1,10 +1,9 @@
-# How to use
 
 [observer tool]
 
 ***
-
-### Caster Lower Thirds
+# Modules
+## Caster Lower Thirds
 1. Add Casters/Analysts
 * Add Names
 * Select Social Media Platform
@@ -22,7 +21,7 @@ http://localhost:3003/pages/op-rcv-caster/gfx.html?set=2
 
 ***
 
-### RCV-Teams
+## RCV-Teams
 Used to set current matchup
 - Team names and tags
 - Format (bo1/bo3/bo5)
@@ -33,7 +32,9 @@ Winning team is highlighted based on score
 Unset: remove current game
 Clear Matches: clear history of matches played
 
-### RCV-Tournament-tree
+***
+
+## RCV-Tournament-tree
 To show a tournament tree (single elimination only for max. 8 teams)
 - Team names and tags
 - Format (bo1/bo3/bo5)
@@ -43,6 +44,53 @@ Radio button applies team tags and names to rcv-teams
 Winning team is highlighted based on score
 [anleitung]
 
-### Champ Select
-Observer Tool required (Champselect synced), RCV-Teams required
+***
 
+## Champ Select
+Observer Tool required (Champselect synced)
+Infos are configured in rcv-teams
+Add link to obs/vmix/whatever
+
+***
+
+## RCV-Rune-gfx
+API Key required
+To display runes during spectator delay (requires game to be live)
+
+Next step to go to next matchup (top-jgl-mid-bot-sup)
+Previous step to go to previous matchup
+Toggle to show/hide
+
+http://localhost:3003/pages/op-rcv-rune-gfx/gfx.html
+
+***
+
+## Ingame
+Requires Observer tool (Ingame synced)
+To show Item purchases, level ups, and inhib timers
+1. Select which item purchases and level ups to show (ctrl-click to select multiple) and save settings
+[screenshot]
+
+Show Inhibtors to display inhib respawn timers
+http://localhost:3003/pages/op-league-in-game/gfx/ingmae.html
+
+***
+
+## End of game
+Requires matchv5 API (API key required)
+### Gold graph
+Shows only gold graph
+
+http://localhost:3003/pages/op-league-end-of-game/gfx/gold.html
+### Pick-Ban order
+Only works if champselect was synced at game start
+
+http://localhost:3003/pages/op-league-end-of-game/gfx/pick-ban-order.html
+### End of game
+Shows Item builds, can be toggled to show damage stats
+
+http://localhost:3003/pages/op-league-end-of-game/gfx/end-of-game.html
+### All in One
+All stats combined (excluding Items)
+
+http://localhost:3003/pages/op-league-end-of-game/gfx/all-in-one.html

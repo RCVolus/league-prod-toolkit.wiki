@@ -32,7 +32,7 @@ To change the team tag background
 add to index.scss
 ```scss
 .rcv-teams-ingame-gfx #tag-container {
-background-image: url(/pages/op-themeing/active/tag_background.png);
+  background-image: url(/pages/op-themeing/active/tag_background.png);
 }
 ```
 
@@ -40,7 +40,7 @@ To change the score display background
 add to index.scss
 ```scss
 .rcv-teams-ingame-gfx #score-container {
-background-image: url(/pages/op-themeing/active/score_background.png);
+  background-image: url(/pages/op-themeing/active/score_background.png);
 }
 ```
 
@@ -48,7 +48,7 @@ background-image: url(/pages/op-themeing/active/score_background.png);
 add to index.scss
 ```scss
 .rcv-casters {
-background-image: url(/pages/op-themeing/active/lowerthird_background.png);
+  background-image: url(/pages/op-themeing/active/lowerthird_background.png);
 }
 ```
 

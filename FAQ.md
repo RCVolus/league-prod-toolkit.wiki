@@ -1,8 +1,8 @@
 # Frequently raised issues
 
-## Toolkit crashes or shows database errors ("[error] plugin-database")
+## Toolkit crashes or shows database errors (`[error] plugin-database`)
 
-### Database error with codeName "AuthenticationFailed"
+### Database error with `codeName: AuthenticationFailed`
 Symptoms: Toolkit crashes when launching start.bat; running `npm start` shows database errors:
 ```
 2022-01-23T11:23:36.044Z [error] plugin-database: {"ok":0,"code":18,"codeName":"AuthenticationFailed","name":"MongoError"}
@@ -18,7 +18,7 @@ setting storageRoot to E:\tools\git\league-prod-toolkit\node_modules\leaguejs\St
 ```
 This error occurs when the database credentials are not configured correctly. Please check if the correct credentials (default is username "root" and no password) are configured in \modules\config\config.json
 
-### Database error with codeName "MongoServerSelectionError"
+### Database error with `codeName MongoServerSelectionError`
 Symptoms: Toolkit starts but shows multiple database errors:
 ```
 2022-02-08T16:00:16.835Z [error] plugin-database: Topology closed
@@ -46,3 +46,7 @@ If the configuration is correct, check if mongoDB is running:
 - If the service is stopped or no status is present, right click -> Start to start mongoDB
 - If no service is present, something went wrong with the mongoDB installation. Uninstall mongoDB and reinstall as an Administrator.
 
+## Toolkit shows multiple `request timed out` errors
+Symptoms: multiple modules show error `Uncaught error in [module]: request timed out` and lpte-svc shows multiple warnings `Awaiting event timed out`
+
+This error occurs when static-league has not finished downloading league assets. Leaving the toolkit running and restarting after download completes usually fixes these errors.

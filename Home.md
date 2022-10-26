@@ -26,5 +26,7 @@ Screens showing postgame stats
 - Gold graph
 
 ## Valorant Features
-(WIP)
-* Custom Agent select overlay
+- Custom Agent select overlay
+- Loading screen overlay
+- Post Game stats for the winning team
+- MVP screen

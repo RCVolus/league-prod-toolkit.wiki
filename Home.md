@@ -12,10 +12,16 @@
 * Apply consistent theming across all generated overlays
 
 ## League Features
-* Custom Champ Select overlay (Implementation of [lol-pick-ban-ui](https://github.com/RCVolus/lol-pick-ban-ui))
-* Rune overview (to kill time during spectator delay, game needs to be live)
-* Ingame animations for level ups and item purchases
-* Ingame inhibitor timers
+### Pregame
+- Lobby information with all players and op.gg links
+- Custom Champ Select overlay (Implementation of [lol-pick-ban-ui](https://github.com/RCVolus/lol-pick-ban-ui))
+- Rune overview (to kill time during spectator delay, game needs to be live)
+
+### Ingame
+- Animations for level ups and item purchases
+- Animations for events (Baron | Dragons | Herald)
+- Custome killfeed
+- Inhibitor timers
 
 ### Postgame
 Screens showing postgame stats

@@ -10,6 +10,7 @@
 * Manage and dynamically update lower thirds for casters
 * Track matchups and scores to automatically generate overlays for ingame, talks and breaks
 * Apply consistent theming across all generated overlays
+* Twitch integration to create predictions and show state in stream (requires a [Twitch-App](https://dev.twitch.tv/console/apps))
 
 ## League Features
 ### Pregame

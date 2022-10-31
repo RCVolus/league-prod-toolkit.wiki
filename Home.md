@@ -16,12 +16,14 @@
 ### Pregame
 - Lobby information with all players and op.gg links
 - Custom Champ Select overlay (Implementation of [lol-pick-ban-ui](https://github.com/RCVolus/lol-pick-ban-ui))
+- Recording and Replay of Champselect
 - Rune overview (to kill time during spectator delay, game needs to be live)
 
 ### Ingame
 - Animations for level ups and item purchases
 - Animations for events (Baron | Dragons | Herald)
-- Custome killfeed
+- Custom killfeed
+- Power-Play timer for Baron ann Elder Dragon
 - Inhibitor timers
 
 ### Postgame

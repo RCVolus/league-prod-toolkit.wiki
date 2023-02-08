@@ -1,4 +1,10 @@
 # Frequently raised issues
+## Toolkit shows `request timed out` errors and ingame events don't show
+
+Symptoms: Toolkit shows warnings `Request was sent, but no handler was executed` and `Awaiting event timed out` as well as error `Request timed out after 5000 ms`
+
+Try restarting the toolkit, especially after a fresh install. If the issue persists, please open an issue.
+
 
 ## Toolkit shows multiple `request timed out` errors / missing assets
 

@@ -1,10 +1,20 @@
 # Frequently raised issues
+
+## Multiple `MODULE_NOT_FOUND` errors when running `install.bat`
+
+Symptoms: install.bat shows multiple errors, showing files `install.js`, `setup.js`, and `app.js` are missing.
+
+This usually happens when trying to run the installer from the source code. Download the latest [release](https://github.com/RCVolus/league-prod-toolkit/releases/latest) instead.
+
+***
+
 ## Toolkit shows `request timed out` errors and ingame events don't show
 
 Symptoms: Toolkit shows warnings `Request was sent, but no handler was executed` and `Awaiting event timed out` as well as error `Request timed out after 5000 ms`
 
 Try restarting the toolkit, especially after a fresh install. If the issue persists, please open an issue.
 
+***
 
 ## Toolkit shows multiple `request timed out` errors / missing assets
 

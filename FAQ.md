@@ -51,3 +51,9 @@ If assets are still missing after a restart or static-league is not downloading 
     "last-downloaded-version": ""
   },
 ```
+
+## Scoreboard of module-league-ingame only updates when page is refreshed
+
+Symptoms: The scoreboard shows kills / game time / towers accurately, but doesn't refresh automatically. Gold is not shown accuretly.
+
+This usually is down to Farsight not being active in the observer tool. Make sure Farsight is enabled and working. If League was recently patched, it's possible memory offsets for Farsight are not yet updated.

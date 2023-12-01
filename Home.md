@@ -45,7 +45,7 @@ Screens showing postgame stats
 - Damage graphs
 - Gold graph
 
-## Valorant Features
+## Valorant Features (currently nonfunctional)
 
 - Custom Agent select overlay
 - Loading screen overlay
